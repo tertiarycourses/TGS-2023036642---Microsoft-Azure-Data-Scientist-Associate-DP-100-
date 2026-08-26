@@ -1,16 +1,14 @@
-# Labs Index
+# DP-100 Labs
 
-Complete the labs in order. Each lab includes objectives, scenario, step-by-step activities, validation checks, cleanup guidance, and course review checkpoints.
+Each lab is self-contained with a guide, starter files, solution files, evidence instructions and a local verifier.
 
-| Lab | Title | Main Topic |
-| --- | --- | --- |
-| 01 | [Azure ML Workspace, Resources, Governance](lab-01-azure-ml-workspace-resources-governance.md) | Workspace setup |
-| 02 | [Data Assets, Datastores, Compute, Environments](lab-02-data-assets-datastores-compute-environments.md) | Assets and compute |
-| 03 | [Automated ML, Model Evaluation, Responsible AI](lab-03-automated-ml-model-evaluation-responsible-ai.md) | AutoML |
-| 04 | [Notebooks, Data Wrangling, MLflow Experiments](lab-04-notebooks-data-wrangling-mlflow-experiments.md) | Experiments |
-| 05 | [Hyperparameter Tuning and Training Jobs](lab-05-hyperparameter-tuning-training-jobs.md) | Training jobs |
-| 06 | [Azure ML Pipelines, Components, Scheduling](lab-06-azure-ml-pipelines-components-scheduling.md) | Pipelines |
-| 07 | [Model Registration, Online and Batch Deployment](lab-07-model-registration-online-batch-deployment.md) | Deployment |
-| 08 | [Language Models, Prompt Engineering, Prompt Flow](lab-08-language-models-prompt-engineering-prompt-flow.md) | Language models |
-| 09 | [RAG, Vector Search, Fine-Tuning Concepts](lab-09-rag-vector-search-fine-tuning-concepts.md) | RAG and tuning |
-| 10 | [DP-100 Capstone and Course Review](lab-10-dp100-capstone-course-review.md) | Integrated review |
+- [Lab 01 - Workspace Architecture and Governance](lab-01-workspace-architecture-and-governance/README.md) - K1 · A1
+- [Lab 02 - Versioned Data, Compute and Environments](lab-02-versioned-data-compute-and-environments/README.md) - K2-K3 · A2
+- [Lab 03 - AutoML Baseline and Responsible Evaluation](lab-03-automl-baseline-and-responsible-evaluation/README.md) - K4 · A3
+- [Lab 04 - Notebook Experiment Tracking with MLflow](lab-04-notebook-experiment-tracking-with-mlflow/README.md) - K5-K6 · A4
+- [Lab 05 - Hyperparameter Sweep and Failure Diagnosis](lab-05-hyperparameter-sweep-and-failure-diagnosis/README.md) - K7 · A4
+- [Lab 06 - Command Job and Reusable Component](lab-06-command-job-and-reusable-component/README.md) - K6 · A5
+- [Lab 07 - Pipeline Orchestration and Scheduling](lab-07-pipeline-orchestration-and-scheduling/README.md) - K7-K8 · A5-A6
+- [Lab 08 - Online and Batch Deployment Decision](lab-08-online-and-batch-deployment-decision/README.md) - K9 · A7
+- [Lab 09 - Prompt Flow Variants and Evaluation](lab-09-prompt-flow-variants-and-evaluation/README.md) - K10 · A7
+- [Lab 10 - RAG Architecture and Capstone Recommendation](lab-10-rag-architecture-and-capstone-recommendation/README.md) - K9-K10 · A8

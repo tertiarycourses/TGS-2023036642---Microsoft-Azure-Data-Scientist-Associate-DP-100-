@@ -1,0 +1,3 @@
+persona,scope,allowed,prohibited
+Data Scientist,workspace,submit jobs,change subscription policy
+Deployment Approver,endpoint,approve traffic,edit training data

@@ -1,0 +1,15 @@
+{
+  "subscription": "<subscription-id>",
+  "resource_group": "rg-dp100-lab",
+  "workspace": "mlw-dp100-lab",
+  "linked_resources": [
+    "storage",
+    "key_vault",
+    "application_insights",
+    "container_registry"
+  ],
+  "tags": {
+    "owner": "learner",
+    "cleanup": "2026-08-27"
+  }
+}

@@ -1,0 +1,7 @@
+$schema: https://azuremlschemas.azureedge.net/latest/automlJob.schema.json
+type: automl
+task: classification
+primary_metric: norm_macro_recall
+limits:
+  timeout_minutes: 30
+  max_trials: 8

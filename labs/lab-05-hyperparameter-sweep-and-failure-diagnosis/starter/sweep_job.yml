@@ -1,0 +1,22 @@
+$schema: https://azuremlschemas.azureedge.net/latest/sweepJob.schema.json
+type: sweep
+sampling_algorithm: random
+search_space:
+  learning_rate:
+    type: loguniform
+    min_value: -6.9
+    max_value: -2.3
+  max_depth:
+    type: choice
+    values: [3, 5, 8]
+objective:
+  primary_metric: validation_f1
+  goal: maximize
+limits:
+  max_total_trials: 12
+  max_concurrent_trials: 3
+early_termination:
+  type: bandit
+  evaluation_interval: 1
+  slack_factor: 0.2
+  delay_evaluation: 2

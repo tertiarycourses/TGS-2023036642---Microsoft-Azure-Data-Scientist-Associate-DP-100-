@@ -1,0 +1,3 @@
+need,choice,reason
+interactive,compute instance,notebook development
+training,compute cluster,elastic CPU jobs

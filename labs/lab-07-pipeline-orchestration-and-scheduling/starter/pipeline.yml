@@ -1,0 +1,13 @@
+$schema: https://azuremlschemas.azureedge.net/latest/pipelineJob.schema.json
+type: pipeline
+jobs:
+  prepare:
+    component: azureml:prepare_data:1
+  train:
+    component: azureml:train_churn:1
+    inputs:
+      data: ${{parent.jobs.prepare.outputs.prepared_data}}
+  evaluate:
+    component: azureml:evaluate_churn:1
+    inputs:
+      model: ${{parent.jobs.train.outputs.model}}

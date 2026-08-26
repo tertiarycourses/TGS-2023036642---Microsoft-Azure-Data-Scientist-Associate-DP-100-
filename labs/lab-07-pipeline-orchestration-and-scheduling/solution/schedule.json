@@ -1,0 +1,7 @@
+{
+  "frequency": "week",
+  "interval": 1,
+  "owner": "mlops@example.invalid",
+  "failure_notification": true,
+  "input_data_version": 1
+}

@@ -1,0 +1,30 @@
+{
+  "name": "policy-chunks",
+  "fields": [
+    {
+      "name": "chunk_id",
+      "type": "Edm.String",
+      "key": true
+    },
+    {
+      "name": "content",
+      "type": "Edm.String",
+      "searchable": true
+    },
+    {
+      "name": "content_vector",
+      "type": "Collection(Edm.Single)",
+      "dimensions": 1536
+    },
+    {
+      "name": "security_label",
+      "type": "Edm.String",
+      "filterable": true
+    },
+    {
+      "name": "source_id",
+      "type": "Edm.String",
+      "filterable": true
+    }
+  ]
+}

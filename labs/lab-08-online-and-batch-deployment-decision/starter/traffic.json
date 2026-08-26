@@ -1,0 +1,8 @@
+{
+  "blue": 90,
+  "green": 10,
+  "rollback": {
+    "error_rate_pct": 2,
+    "p95_latency_ms": 500
+  }
+}

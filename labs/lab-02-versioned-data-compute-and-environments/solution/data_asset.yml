@@ -1,0 +1,5 @@
+$schema: https://azuremlschemas.azureedge.net/latest/data.schema.json
+name: churn-training
+version: 1
+type: uri_file
+path: ./sample_churn.csv

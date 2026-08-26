@@ -1,0 +1,11 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandComponent.schema.json
+name: train_churn
+version: 1
+type: command
+inputs:
+  data: {type: uri_file}
+outputs:
+  model: {type: mlflow_model}
+code: ./src
+command: python train.py --data ${{inputs.data}} --out ${{outputs.model}}
+environment: azureml:dp100-sklearn:1
