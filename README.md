@@ -14,6 +14,15 @@
 
 </div>
 
+| Course detail | Information |
+|---|---|
+| Course code | `TGS-2023036642` |
+| Programme | SkillsFuture WSQ |
+| Duration | 2 days · 16 hours |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-microsoft-azure-data-scientist-associate-dp-100.html) |
+| Funding | Up to 70% WSQ course-fee funding for eligible learners and employers. Eligibility and terms apply; see the registration page. |
+| Provider | Tertiary Infotech Academy Pte Ltd (UEN 201200696W) |
+
 ## Course preview
 
 ![Screenshot of the DP-100 course page](screenshot.png)
